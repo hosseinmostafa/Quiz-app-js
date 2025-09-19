@@ -1,0 +1,117 @@
+/* Variables */
+:root {
+    --primary-color: #38bdf8;
+    --secondary-color: #1e293b;
+    --text-color: #f8fafc;
+    --border-radius: 12px;
+    --transition: all 0.3s ease;
+}
+
+/* Quiz App */
+.quiz-app {
+    background: var(--secondary-color);
+    color: var(--text-color);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    max-width: 700px;
+    margin: 2rem auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.quiz-app .quiz-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.quiz-app .quiz-area h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.quiz-app .answers-area .answer {
+    background: #0f172a;
+    padding: 1rem;
+    border-radius: var(--border-radius);
+    margin-bottom: 0.75rem;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: var(--transition);
+}
+
+.quiz-app .answers-area .answer:hover {
+    border-color: var(--primary-color);
+    transform: translateX(5px);
+}
+
+.quiz-app .answers-area .answer input {
+    margin-right: 0.5rem;
+}
+
+.quiz-app .submit-button {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.quiz-app .submit-button:hover {
+    background: #0ea5e9;
+}
+
+.quiz-app .bullets {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.quiz-app .bullets span {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: #334155;
+    margin: 0 5px;
+    transition: var(--transition);
+}
+
+.quiz-app .bullets span.on {
+    background: var(--primary-color);
+}
+
+.quiz-app .results {
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .quiz-app {
+        padding: 1rem;
+    }
+
+    .quiz-app .quiz-area h2 {
+        font-size: 1.25rem;
+    }
+
+    .quiz-app .submit-button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .quiz-app {
+        padding: 0.75rem;
+    }
+
+    .quiz-app .quiz-area h2 {
+        font-size: 1rem;
+    }
+}
